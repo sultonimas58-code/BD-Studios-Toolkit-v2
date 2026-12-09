@@ -46,7 +46,7 @@ Repository ini adalah versi v2 khusus Cloudflare Pages. Hubungkan repository `su
 - Build output directory: `dist`
 - Production branch: `main`
 
-File `public/_redirects` menjaga routing SPA tetap berjalan di Cloudflare Pages.
+File `wrangler.jsonc` mengatur asset directory `dist` dan fallback SPA native Cloudflare. Jalankan `npm run deploy` untuk deployment Cloudflare Workers dengan static assets.
 
 ## Catatan browser
 
